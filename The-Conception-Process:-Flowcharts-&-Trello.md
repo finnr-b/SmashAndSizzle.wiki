@@ -8,3 +8,7 @@
 
 ## Cooking the Patty:
 <img width="1200" height="400" alt="Patty Flowchart" src="https://github.com/user-attachments/assets/05901c78-48d8-4caa-be08-11d6e7bd26bd" />
+
+
+# Trello Plan (as of 31/7/25):
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/0026bb00-58a2-4a7a-9d74-49f93909c5ab" />
