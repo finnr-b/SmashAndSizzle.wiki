@@ -6,7 +6,7 @@
 This flowchart details the menus across my game, including the main menu & pause menu.
 
 ## Gameplay Flow:
-<img width="1200" height="480" alt="Gameplay Flow" src="https://github.com/user-attachments/assets/37c808f2-d1a3-4ab2-8291-447c898a72d0" />
+<img width="1000" height="480" alt="Gameplay Flow" src="https://github.com/user-attachments/assets/37c808f2-d1a3-4ab2-8291-447c898a72d0" />
 
 The flowcharts above and below go in-depth into the gameplay loop I hope to have in _Undercooked_.
 
