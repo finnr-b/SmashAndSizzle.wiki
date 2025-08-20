@@ -7,3 +7,5 @@ Cooking Fever Player Count: Griffiths, D. (2024) Celebrating 10 years of Cooking
 "A good time-killer without any part that’s super infuriating" quote: Lee, S. (2020) Papa’s Rankeria, Union St. Journal. Available at: [https://unionstreetjournal.com/2020/03/papas-rankeria/](https://unionstreetjournal.com/2020/03/papas-rankeria/) (Accessed: 31 July 2025). 
 
 Cooking Fever Award Win: LT Game Awards Laureates (2022) LT Game Awards. Available at: [https://web.archive.org/web/20221201132902/https://www.gameawards.lt/istorija/](https://web.archive.org/web/20221201132902/https://www.gameawards.lt/istorija/) (Accessed: 31 July 2025).
+
+Cooking Fever Criticism: M., J. (2018) A money making racket, Common Sense Media. Available at: https://www.commonsensemedia.org/users/juliem20 (Accessed: 31 July 2025).
