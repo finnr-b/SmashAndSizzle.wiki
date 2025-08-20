@@ -2,7 +2,7 @@
 My goal with this project is to create an addictive cooking game where you serve burgers with unique recipes to customers and face consequences if the cooked food is not to the satisfaction of the customer. I plan to have cooking mechanics where the burger cooks and changes colour depending on how cooked it is. I also want to include a mechanic where the customers can give unique orders, randomly selecting different ingredients for the burgers they want. A stretch goal mechanic I would like to include is serving undercooked food to the customer, which would result in food poisoning and lower the vibe by 50%.
 
 # Inspirations:
-I have looked into two games to gather an understanding and to gain inspiration for Undercooked. The games I looked into are _Cooking Fever_ (Nordcurrent, 2014) and _Papa's Burgeria_ (Flipline Studios, 2010).
+I have looked into two games to gather an understanding and to gain inspiration for _Undercooked_. The games I looked into are _Cooking Fever_ (Nordcurrent, 2014) and _Papa's Burgeria_ (Flipline Studios, 2010).
 
 ## Cooking Fever:
 
