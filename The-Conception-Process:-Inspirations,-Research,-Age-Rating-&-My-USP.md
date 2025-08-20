@@ -5,6 +5,9 @@ My goal with this project is to create an addictive cooking game where you serve
 I have looked into two games to gather an understanding and to gain inspiration for Undercooked. The games I looked into are _Cooking Fever_ (Nordcurrent, 2014) and _Papa's Burgeria_ (Flipline Studios, 2010).
 
 ## Cooking Fever:
+
+![cooking fever logo](https://github.com/user-attachments/assets/8c7bb646-992f-4ed3-a2a8-bcfe337ccb4c)
+
 _Cooking Fever_ is a mobile game developed by Lithuanian studio Nordcurrent and was released in 2014. Since its release, _Cooking Fever_ has been downloaded over 450 million times [(Griffiths, 2024)](https://www.pocketgamer.biz/celebrating-10-years-of-cooking-fever-and-nordcurrents-sustained-success/). In addition, _Cooking Fever_ won the Game of the Year award at the LT Game Awards event in 2015 [(LT Game Awards Laureates, 2022)](https://web.archive.org/web/20221201132902/https://www.gameawards.lt/istorija/). However, the game has received criticism for having a repetitive game loop unless you spend real-life money on the game [(M., 2018)](https://www.commonsensemedia.org/users/juliem20).
 
 ## Papa's Burgeria:
