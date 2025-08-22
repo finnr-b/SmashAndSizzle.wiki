@@ -8,6 +8,8 @@ Papa's Burgeria Logo: Flipline Studios (2012) Papa’s Burgeria, Cool Math Games
 
 Cooking Fever Player Count: Griffiths, D. (2024) Celebrating 10 years of Cooking Fever and Nordcurrent’s sustained success, PocketGamer.biz. Available at: [https://pocketgamer.biz/celebrating-10-years-of-cooking-fever-and-nordcurrents-sustained-success/](https://www.pocketgamer.biz/celebrating-10-years-of-cooking-fever-and-nordcurrents-sustained-success/) (Accessed: 31 July 2025).
 
+Most Downloaded Mobile Games: Knezovic, A. (2025) 100 Most Downloaded Mobile Games of All Time: 2025 Rankings, Udonis. Available at: https://www.blog.udonis.co/mobile-marketing/mobile-games/most-downloaded-mobile-games (Accessed: August 2025).
+
 "A good time-killer without any part that’s super infuriating" quote: Lee, S. (2020) Papa’s Rankeria, Union St. Journal. Available at: [https://unionstreetjournal.com/2020/03/papas-rankeria/](https://unionstreetjournal.com/2020/03/papas-rankeria/) (Accessed: 31 July 2025). 
 
 Cooking Fever Award Win: LT Game Awards Laureates (2022) LT Game Awards. Available at: [https://web.archive.org/web/20221201132902/https://www.gameawards.lt/istorija/](https://web.archive.org/web/20221201132902/https://www.gameawards.lt/istorija/) (Accessed: 31 July 2025).
