@@ -1,1 +1,1 @@
-Welcome to the Undercooked wiki!
+Welcome to the Smash and Sizzle wiki!
