@@ -17,4 +17,4 @@ The flowcharts above and below go in-depth into the gameplay loop I hope to have
 # Trello Plan (as of 31/7/25):
 <img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/0026bb00-58a2-4a7a-9d74-49f93909c5ab" />
 
-With the advice of a lecturer, I decided to plan my production via Trello. Using this will allow me to keep track of my goals during the production of Undercooked and make any adjustments necessary, depending on how smoothly the production goes.
+With the advice of a lecturer, I decided to plan my production via Smash and Sizzle. Using this will allow me to keep track of my goals during the production of Undercooked and make any adjustments necessary, depending on how smoothly the production goes.
