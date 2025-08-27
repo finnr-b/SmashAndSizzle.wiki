@@ -26,7 +26,7 @@ Released in 2010, _Papa's Burgeria_ was well received by fans of the Papa Louie 
 The Papa Louie games are a series of food management games all themed around different types of restaurants. I specifically chose _Papa's Burgeria_ because it was the most relevant to my concept.
 
 ### Overall Thoughts:
-Based on the two games I've talked about here and having played a bit of both, I found myself drawn to _Cooking Fever_ the most. Papa's Burgeria is fun, but the gameplay loop present in that game is not what I'm looking for. I also dislike having to navigate to different menu screens to cook the burger. I much prefer making all the ingredients in the same menu. 
+Based on the two games I've talked about here and having played both of them, I found myself drawn to _Cooking Fever_ the most. Papa's Burgeria is fun, but the gameplay loop present in that game is not what I'm looking for. I also dislike having to navigate to different menu screens to cook the burger. I much prefer making all the ingredients in the same menu. 
 
 I’m also not a fan of the graphics present in both games are also not what I want my game to look like. I plan for my game to have a realistic 3D art style. Papa’s Burgeria and Cooking Fever both contain stylised art styles. While Papa’s Burgeria’s art style is consistent with the Papa Louie series, it’s an art style that doesn't appeal to me and the creative vision I have for the game.
 
@@ -34,4 +34,8 @@ On a positive note, I like that both Cooking Fever and Papa’s Burgeria are tar
 
 
 # Unique Selling Points:
-One of my biggest USPs for _Smash and Sizzle_ is an obsessive game loop. I plan for the vibe to decrease over time in-game naturally, but the player can increase it by serving well-cooked orders to the partygoers and customers. I also want to try to implement a scoreboard of the longest times a player can go before the vibe reaches 0%. I would put this in as another stretch goal for my game. In addition, this encourages replayability as the player will want to try to beat their previous scores. It will also allow the player to try improving their speed, accuracy and memory skills. The gameplay flow and loop from both of these games is something I would like to replicate in _Smash and Sizzle_. I also know that I will have an audience who would be interested in this kind of game due to the high amount of downloads _Cooking Fever_ has and the online community gathered by not just _Cooking Fever_ and _Papa's Burgeria_, but also other game series such as _Overcooked!_ (Ghost Town Games, 2016 & 2018) & _Cook, Serve, Delicious!_ (Vertigo Gaming, 2012, 2017 & 2020).
+One of my biggest USPs for _Smash and Sizzle_ is an obsessive game loop. I plan for the vibe to decrease over time in-game naturally, but the player can increase it by serving well-cooked orders to the partygoers and customers.
+
+I also want to implement a scoreboard of the longest times a player can go before the vibe reaches 0%. I would put this in as another stretch goal for my game. Additionally, this encourages replayability, as players will want to try to beat their previous scores. It will also allow the player to try improving their speed, accuracy and memory skills.
+
+The gameplay flow and loop from both of these games is something I would like to replicate in _Smash and Sizzle_ because it matches the type of gameplay I'd like in my game. I also know that I will have an audience who would be interested in this kind of game due to the high amount of downloads _Cooking Fever_ has and the online community gathered by not just _Cooking Fever_ and _Papa's Burgeria_, but also other game series such as _Overcooked!_ (Ghost Town Games, 2016 & 2018) & _Cook, Serve, Delicious!_ (Vertigo Gaming, 2012, 2017 & 2020).
