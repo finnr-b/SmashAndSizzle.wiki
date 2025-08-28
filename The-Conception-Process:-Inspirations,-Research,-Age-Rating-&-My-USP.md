@@ -25,16 +25,16 @@ Released in 2010, _Papa's Burgeria_ was well received by fans of the Papa Louie 
 
 The Papa Louie games are a series of food management games all themed around different types of restaurants. I specifically chose _Papa's Burgeria_ because it was the most relevant to my concept.
 
-### Overall Thoughts:
+### Overall Thoughts and Age Rating:
 Based on the two games I've talked about here and having played both of them, I found myself drawn to _Cooking Fever_ the most. Papa's Burgeria is fun, but the gameplay loop present in that game is not what I'm looking for. I also dislike having to navigate to different menu screens to cook the burger. I much prefer making all the ingredients in the same menu. 
 
-I’m also not a fan of the graphics present in both games are also not what I want my game to look like. I plan for my game to have a realistic 3D art style. Papa’s Burgeria and Cooking Fever both contain stylised art styles. While Papa’s Burgeria’s art style is consistent with the Papa Louie series, it’s an art style that doesn't appeal to me and the creative vision I have for the game.
+I’m also not a fan of the graphics present in both games, and they are not what I want my game to look like. I plan for my game to have a realistic 3D art style. _Papa’s Burgeria_ and _Cooking Fever_ both contain stylised art styles. While _Papa’s Burgeria_’s art style is consistent with the Papa Louie series, it’s an art style that doesn't appeal to me or fit the creative vision I have for my game.
 
-On a positive note, I like that both Cooking Fever and Papa’s Burgeria are targeted towards children. The stylised art style in both games definitely appeals towards kids, and the controls in both games are simple and easy to understand. Although children could play Smash and Sizzle, the realistic 3D art style might not appeal to them, but rather more so towards teens and older people.
+On a positive note, I like that both Cooking Fever and Papa’s Burgeria are targeted towards children. The stylised art style in both games definitely appeals towards kids, and the controls in both games are simple and easy to understand. Although children could play Smash and Sizzle, the realistic 3D art style might not appeal to them, but rather more so to teenagers and older players. I'm planning to aim for a PEGI 7, but kids might not be too entranced by spending time playing this game.
 
 
 # Unique Selling Points:
-One of my biggest USPs for _Smash and Sizzle_ is an obsessive game loop. I plan for the vibe to decrease over time in-game naturally, but the player can increase it by serving well-cooked orders to the partygoers and customers.
+One of my main USPs for _Smash and Sizzle_ is its addictive game loop. I intend for the atmosphere to gradually fade during gameplay, but players can boost it by serving well-prepared orders to the partygoers and customers.
 
 I also want to implement a scoreboard of the longest times a player can go before the vibe reaches 0%. I would put this in as another stretch goal for my game. Additionally, this encourages replayability, as players will want to try to beat their previous scores. It will also allow the player to try improving their speed, accuracy and memory skills.
 
