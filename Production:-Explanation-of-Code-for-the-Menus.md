@@ -4,7 +4,7 @@ Smash and Sizzle features a functioning Main Menu, Pause Menu and Game Over Scre
 
 ## Main Menu: ## 
 
-With this script, the player can do two things. The player can start and quit the game. The player will see the main menu as soon as the game opens. Here's how the script looks:
+With this script, the player can do two things. The player can start and quit the game at any time. The player will see the main menu as soon as the game opens. Here's how the script looks:
 
     using System.Collections;
     using System.Collections.Generic;
@@ -123,3 +123,35 @@ Here's how the script looks:
 		Debug.Log("The application has quit.");
 	}
     }
+
+# The End Script
+
+This script enables the player to restart the game, return to the main menu, or quit the game entirely. This script is repeated on both the victory screen and the game-over screen.
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class EndScreen : MonoBehaviour
+{
+    // Try again!
+    public void RestartGame()
+    {
+        SceneManager.LoadScene("MainGame");
+    }
+
+    // Back to Menu
+    public void GoToMainMenu()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("MainMenu");
+    }
+
+    // Time to play something else.
+    public void QuitGame()
+    {
+        Application.Quit();
+        Debug.Log("The application has quit.");
+    }
+}
