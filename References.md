@@ -24,6 +24,8 @@ Cooking Programming: Design and Deploy (2022) RPG Hero Cafe, YouTube. Available 
 
 Table Asset: Diabolical Games (2023) Destructible Wooden Table, Unity Asset Store. Available at: https://assetstore.unity.com/packages/3d/props/furniture/destructible-wooden-table-260169 (Accessed: August 2025). 
 
+Timer Programming: French, J. (2020) How to make a countdown timer in Unity (in minutes + seconds), Game Dev Beginner. Available at: https://gamedevbeginner.com/how-to-make-countdown-timer-in-unity-minutes-seconds/ (Accessed: August 2025). 
+
 Grill Asset: Justel, G. (2021) Grill, Fab. Available at: https://www.fab.com/listings/e8b9907e-e1ed-420b-83d5-250656f90735 (Accessed: August 2025). 
 
 Grass Texture: LowlyPoly (2019) Stylized Grass Texture, Unity Asset Store. Available at: https://assetstore.unity.com/packages/2d/textures-materials/glass/stylized-grass-texture-153153 (Accessed: August 2025). 
