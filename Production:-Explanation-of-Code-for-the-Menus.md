@@ -124,7 +124,7 @@ Here's how the script looks:
 	}
     }
 
-# The End Script
+## The End Script
 
 This script enables the player to restart the game, return to the main menu, or quit the game entirely. This script is repeated on both the victory screen and the game-over screen.
 
