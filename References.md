@@ -20,6 +20,8 @@ Cooking Fever Criticism: M., J. (2018) A money making racket, Common Sense Media
 
 NPCs: Chepatack (2025) npc_casual_set_00, Unity Asset Store. Available at: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/npc-casual-set-00-326131 (Accessed: August 2025).
 
+Cooking Programming: Design and Deploy (2022) RPG Hero Cafe, YouTube. Available at: https://www.youtube.com/playlist?list=PL4UezTfGBADCM8bLMYsiV0rzqOCD7XcEe (Accessed: August 2025).
+
 Table Asset: Diabolical Games (2023) Destructible Wooden Table, Unity Asset Store. Available at: https://assetstore.unity.com/packages/3d/props/furniture/destructible-wooden-table-260169 (Accessed: August 2025). 
 
 Grill Asset: Justel, G. (2021) Grill, Fab. Available at: https://www.fab.com/listings/e8b9907e-e1ed-420b-83d5-250656f90735 (Accessed: August 2025). 
@@ -28,4 +30,4 @@ Grass Texture: LowlyPoly (2019) Stylized Grass Texture, Unity Asset Store. Avail
 
 Burger Asset: Perry, J. (2023) Free Burger, itch.io. Available at: https://jasmine-perry.itch.io/free-burger (Accessed: August 2025).
 
-Plate Asset: Robot Skeleton (2019) Plates, Bowls & Mugs Pack, Unity Asset Store. Available at: https://assetstore.unity.com/packages/3d/props/interior/plates-bowls-mugs-pack-146682 (Accessed: August 2025). 
+Plate Asset: Robot Skeleton (2019) Plates, Bowls & Mugs Pack, Unity Asset Store. Available at: https://assetstore.unity.com/packages/3d/props/interior/plates-bowls-mugs-pack-146682 (Accessed: August 2025).
